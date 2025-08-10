@@ -1,0 +1,46 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs & caches
+*.log
+coverage/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+
+# Python
+.venv/
+env/
+venv/
+dist/
+build/
+
+# Node / JS
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+.turbo/
+.next/
+out/
+
+# Java / Kotlin / Gradle
+target/
+.gradle/
+build/
+
+# Dotenv
+.env
+.env.*
+.env.local
+.envrc
+
+# Misc
+*.tmp
+*.swp
+*.swo
